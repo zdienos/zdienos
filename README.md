@@ -18,11 +18,11 @@
 
 #### ✍ Latest Blog Posts
 <!-- BLOG:START -->
+- [CodeIgniter 3 di PHP 8: Login Rusak dan Cara Mengatasinya](https://blog.zdienos.com/2026/12/codeigniter-3-di-php-8.html)
+- [Jadi Developer Sekarang Cukup Modal Ide dan Langganan AI?](https://blog.zdienos.com/2026/12/jadi-developer-sekarang-cukup-modal-ide.html)
+- [Cara Meniru Suara Sendiri di Laptop Linux Tanpa GPU](https://blog.zdienos.com/2026/12/cara-meniru-suara-sendiri-di-laptop.html)
 - [Mengambil Alih Aplikasi Web yang Ditinggal Vendor](https://blog.zdienos.com/2026/10/mengambil-alih-aplikasi-web-yang-ditinggal-vendor.html)
 - [Install Banyak Versi PHP dengan XAMPP di Linux](https://blog.zdienos.com/2026/05/install-banyak-versi-php-dengan-xampp-linux.html)
-- [Auto Update Blog Posts di GitHub Profile](https://blog.zdienos.com/2026/05/auto-update-blog-posts-di-github-profile.html)
-- [Context Engineering vs Prompt Engineering: Apa Bedanya?](https://blog.zdienos.com/2026/05/context-engineering-vs-prompt-engineering.html)
-- [Setup Server CentOS 7 dengan XAMPP untuk Backup Database](https://blog.zdienos.com/2026/05/setup-server-centos-7-dengan-xampp.html)
 <!-- BLOG:END -->
 
 #### 🛠 Stacks
